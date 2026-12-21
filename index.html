@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en" class="no-js">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Hudson Jimenez — Engineering × Distressed Credit</title>
+  <meta name="description" content="Hudson Jimenez: Computer Engineering at Penn. Data systems for distressed credit and fintech, hardware, games, and network design.">
+  <meta name="theme-color" content="#0c0c0d">
+  <meta property="og:title" content="Hudson Jimenez">
+  <meta property="og:description" content="Computer Engineering at Penn. Data systems for distressed credit and fintech.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://hudsonjimenez.dev/">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&family=Space+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+  <script>document.documentElement.classList.replace('no-js', 'js');</script>
+</head>
+<body>
+  <a class="skip" href="#main">Skip to content</a>
+
+  <header class="nav" id="nav">
+    <div class="wrap nav__inner">
+      <a class="nav__mark" href="#top" aria-label="Hudson Jimenez, home">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8" fill="none" stroke="#c9a54c" stroke-width="2.5"/><circle cx="12" cy="12" r="3" fill="#c9a54c"/></svg>
+        HUDSON JIMENEZ
+      </a>
+      <nav aria-label="Primary">
+        <ul class="nav__links">
+          <li><a href="#work" data-spy>Work</a></li>
+          <li><a href="#projects" data-spy>Projects</a></li>
+          <li><a href="#elsewhere" data-spy>Elsewhere</a></li>
+          <li><a href="#contact" data-spy>Contact</a></li>
+          <li class="keep"><a class="nav__cta" href="resume.pdf">Resume</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <svg class="circuit" id="circuit" aria-hidden="true" focusable="false">
+      <defs>
+        <radialGradient id="c-fade" gradientUnits="userSpaceOnUse" cx="0" cy="0" r="1">
+          <stop offset="0" stop-color="white"/>
+          <stop offset="0.55" stop-color="white"/>
+          <stop offset="1" stop-color="black"/>
+        </radialGradient>
+        <mask id="c-ghost-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="100%" height="100%">
+          <rect id="c-ghost-fade" x="0" y="0" width="100%" height="100%" fill="url(#c-fade)"/>
+        </mask>
+      </defs>
+      <g id="c-ghost"></g>
+      <g id="c-bus"></g>
+      <g id="c-main"></g>
+      <g id="c-fx"></g>
+      <g id="c-stops"></g>
+      <g id="c-pads"></g>
+      <g id="c-gnd"></g>
+    </svg>
+
+    <!-- ============================== HERO: U1 ============================== -->
+    <section class="hero" id="top">
+      <div class="wrap">
+        <span class="silk">U1 · HUDSON-JIMENEZ</span>
+        <div class="hero__chip" id="u1">
+          <p class="eyebrow">Computer Engineering · UPenn</p>
+          <h1>Hudson Jimenez</h1>
+          <p class="hero__identity">I build <em>data systems for distressed credit</em> and fintech.</p>
+          <p class="hero__lede">
+            BSE in Computer Engineering at Penn, planning on submatriculating into a Data Science master's.
+            This summer, I crafted new types of structured data and turned that data into over a dozen
+            working prototypes of products with underlying big data pipelines and generative AI insights.
+          </p>
+          <div class="hero__actions">
+            <a class="btn btn--solid" href="#work">See the work</a>
+            <a class="btn" href="resume.pdf">Resume</a>
+            <a class="btn" href="https://github.com/HudsonJimenez1" target="_blank" rel="noopener" aria-label="GitHub">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M8 0C3.58 0 0 3.58 0 8c0 3.54 2.29 6.53 5.47 7.59.4.07.55-.17.55-.38 0-.19-.01-.82-.01-1.49-2.01.37-2.53-.49-2.69-.94-.09-.23-.48-.94-.82-1.13-.28-.15-.68-.52-.01-.53.63-.01 1.08.58 1.23.82.72 1.21 1.87.87 2.33.66.07-.52.28-.87.51-1.07-1.78-.2-3.64-.89-3.64-3.95 0-.87.31-1.59.82-2.15-.08-.2-.36-1.02.08-2.12 0 0 .67-.21 2.2.82.64-.18 1.32-.27 2-.27.68 0 1.36.09 2 .27 1.53-1.04 2.2-.82 2.2-.82.44 1.1.16 1.92.08 2.12.51.56.82 1.27.82 2.15 0 3.07-1.87 3.75-3.65 3.95.29.25.54.73.54 1.48 0 1.07-.01 1.93-.01 2.2 0 .21.15.46.55.38A8.013 8.013 0 0016 8c0-4.42-3.58-8-8-8z"/></svg>
+              GitHub
+            </a>
+            <a class="btn" href="https://www.linkedin.com/in/hudson-jimenez" target="_blank" rel="noopener" aria-label="LinkedIn">
+              <svg viewBox="0 0 16 16" aria-hidden="true"><path fill="currentColor" d="M0 1.15C0 .52.52 0 1.18 0h13.64C15.48 0 16 .52 16 1.15v13.7c0 .63-.52 1.15-1.18 1.15H1.18C.52 16 0 15.48 0 14.85V1.15zM4.94 13.4V6.17h-2.4v7.23h2.4zM3.74 5.18c.84 0 1.36-.56 1.36-1.25-.02-.71-.52-1.25-1.34-1.25-.82 0-1.36.54-1.36 1.25 0 .69.52 1.25 1.32 1.25h.02zm2.53 8.22h2.4V9.36c0-.22.02-.43.08-.59.17-.43.57-.88 1.23-.88.87 0 1.22.66 1.22 1.63v3.88h2.4V9.25c0-2.22-1.18-3.25-2.76-3.25-1.27 0-1.84.7-2.16 1.2v.03h-.02l.02-.03V6.17h-2.4c.03.68 0 7.23 0 7.23z"/></svg>
+              LinkedIn
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 01 WORK ============================== -->
+    <section class="section" id="work">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num" data-stop="major">01 · Work</p>
+          <h2 class="reveal">Selected work</h2>
+          <p class="section__intro reveal">Three projects in depth: an internship, a game, and a piece of hardware.</p>
+        </header>
+
+        <!-- CredX -->
+        <article class="proj proj--fig" id="credx">
+          <div class="proj__head">
+            <p class="proj__tag"><i></i><i class="l-fin"></i>Engineering × Finance</p>
+            <h3 data-stop="minor">CredX.AI: building datasets that didn't exist</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                Many of the keys in stressed or distressed credit (e.g., covenants, collateral, or baskets)
+                are buried in indentures, credit agreements and amendments. For most of the features I worked on,
+                the insight was <em>synthesizing a confluence of data sources</em> to provide as clear a picture as
+                possible. As a backend dev intern I took fragmented data sources, put the pieces together, used
+                generative AI pipelines to gain new insights, and packaged them in 20–25 prototype data views
+                for clients.
+              </p>
+            </div>
+            <ul class="chips reveal"><li>PySpark</li><li>Polars</li><li>Databricks SQL</li><li>Multi-LLM</li><li>Credit docs</li></ul>
+            <ul class="proj__stats reveal">
+              <li><b>20–25</b><span>net-new feature prototypes</span></li>
+              <li><b>10,000+</b><span>documents processed</span></li>
+            </ul>
+          </div>
+          <figure class="proj__fig reveal">
+            <!-- credx-chart:start -->
+<svg class="chart chart--lg" viewBox="0 0 720 380" role="img" aria-label="Illustrative chart: a bond's price drifting, then gapping down, with filing markers" xmlns="http://www.w3.org/2000/svg"><g stroke="#C9A54C" stroke-opacity="0.08" stroke-width="1"><line x1="10" y1="280.5" x2="658" y2="280.5"/><line x1="10" y1="245.9" x2="658" y2="245.9"/><line x1="10" y1="211.2" x2="658" y2="211.2"/><line x1="10" y1="176.6" x2="658" y2="176.6"/><line x1="10" y1="141.9" x2="658" y2="141.9"/><line x1="10" y1="107.3" x2="658" y2="107.3"/><line x1="10" y1="72.6" x2="658" y2="72.6"/><line x1="10" y1="38" x2="658" y2="38"/></g><g font-family="JetBrains Mono, monospace" font-size="16" fill="#9C9890"><text x="666" y="285.8">65</text><text x="666" y="251.2">70</text><text x="666" y="216.5">75</text><text x="666" y="181.9">80</text><text x="666" y="147.2">85</text><text x="666" y="112.6">90</text><text x="666" y="77.9">95</text><text x="666" y="43.3">100</text></g><g opacity="0.55"><rect x="11.2" y="344.1" width="4.9" height="19.9" fill="#3FB950"/><rect x="18.4" y="343" width="4.9" height="21" fill="#F85149"/><rect x="25.6" y="341.5" width="4.9" height="22.5" fill="#F85149"/><rect x="32.8" y="339.2" width="4.9" height="24.8" fill="#F85149"/><rect x="40" y="342.7" width="4.9" height="21.3" fill="#F85149"/><rect x="47.2" y="341" width="4.9" height="23" fill="#3FB950"/><rect x="54.4" y="344.2" width="4.9" height="19.8" fill="#F85149"/><rect x="61.6" y="340.3" width="4.9" height="23.7" fill="#F85149"/><rect x="68.8" y="340.7" width="4.9" height="23.3" fill="#F85149"/><rect x="76" y="342.6" width="4.9" height="21.4" fill="#F85149"/><rect x="83.2" y="339.5" width="4.9" height="24.5" fill="#3FB950"/><rect x="90.4" y="341.5" width="4.9" height="22.5" fill="#3FB950"/><rect x="97.6" y="339.3" width="4.9" height="24.7" fill="#3FB950"/><rect x="104.8" y="342.6" width="4.9" height="21.4" fill="#F85149"/><rect x="112" y="340" width="4.9" height="24" fill="#F85149"/><rect x="119.2" y="343" width="4.9" height="21" fill="#F85149"/><rect x="126.4" y="344.3" width="4.9" height="19.7" fill="#3FB950"/><rect x="133.6" y="339.2" width="4.9" height="24.8" fill="#3FB950"/><rect x="140.8" y="339.1" width="4.9" height="24.9" fill="#F85149"/><rect x="148" y="340" width="4.9" height="24" fill="#3FB950"/><rect x="155.2" y="340.4" width="4.9" height="23.6" fill="#F85149"/><rect x="162.4" y="339.8" width="4.9" height="24.2" fill="#F85149"/><rect x="169.6" y="338.2" width="4.9" height="25.8" fill="#F85149"/><rect x="176.8" y="344.3" width="4.9" height="19.7" fill="#3FB950"/><rect x="184" y="342.2" width="4.9" height="21.8" fill="#F85149"/><rect x="191.2" y="340.5" width="4.9" height="23.5" fill="#3FB950"/><rect x="198.4" y="342.7" width="4.9" height="21.3" fill="#F85149"/><rect x="205.6" y="340" width="4.9" height="24" fill="#F85149"/><rect x="212.8" y="342.4" width="4.9" height="21.6" fill="#F85149"/><rect x="220" y="341.9" width="4.9" height="22.1" fill="#F85149"/><rect x="227.2" y="339.2" width="4.9" height="24.8" fill="#3FB950"/><rect x="234.4" y="341.3" width="4.9" height="22.7" fill="#F85149"/><rect x="241.6" y="339.8" width="4.9" height="24.2" fill="#F85149"/><rect x="248.8" y="339.3" width="4.9" height="24.7" fill="#F85149"/><rect x="256" y="340.2" width="4.9" height="23.8" fill="#3FB950"/><rect x="263.2" y="341.4" width="4.9" height="22.6" fill="#3FB950"/><rect x="270.4" y="341" width="4.9" height="23" fill="#F85149"/><rect x="277.6" y="340.5" width="4.9" height="23.5" fill="#F85149"/><rect x="284.8" y="343.5" width="4.9" height="20.5" fill="#F85149"/><rect x="292" y="339.8" width="4.9" height="24.2" fill="#3FB950"/><rect x="299.2" y="340.7" width="4.9" height="23.3" fill="#3FB950"/><rect x="306.4" y="344.5" width="4.9" height="19.5" fill="#F85149"/><rect x="313.6" y="342.8" width="4.9" height="21.2" fill="#F85149"/><rect x="320.8" y="341.9" width="4.9" height="22.1" fill="#F85149"/><rect x="328" y="340.6" width="4.9" height="23.4" fill="#F85149"/><rect x="335.2" y="341.4" width="4.9" height="22.6" fill="#F85149"/><rect x="342.4" y="344.2" width="4.9" height="19.8" fill="#3FB950"/><rect x="349.6" y="340.9" width="4.9" height="23.1" fill="#F85149"/><rect x="356.8" y="342.9" width="4.9" height="21.1" fill="#F85149"/><rect x="364" y="343.5" width="4.9" height="20.5" fill="#F85149"/><rect x="371.2" y="344.2" width="4.9" height="19.8" fill="#3FB950"/><rect x="378.4" y="340.6" width="4.9" height="23.4" fill="#F85149"/><rect x="385.6" y="339.9" width="4.9" height="24.1" fill="#F85149"/><rect x="392.8" y="342.8" width="4.9" height="21.2" fill="#F85149"/><rect x="400" y="339.8" width="4.9" height="24.2" fill="#3FB950"/><rect x="407.2" y="340.7" width="4.9" height="23.3" fill="#F85149"/><rect x="414.4" y="290.5" width="4.9" height="73.5" fill="#F85149"/><rect x="421.6" y="324.1" width="4.9" height="39.9" fill="#3FB950"/><rect x="428.8" y="330.7" width="4.9" height="33.3" fill="#3FB950"/><rect x="436" y="329.8" width="4.9" height="34.2" fill="#F85149"/><rect x="443.2" y="332.7" width="4.9" height="31.3" fill="#F85149"/><rect x="450.4" y="339.3" width="4.9" height="24.7" fill="#F85149"/><rect x="457.6" y="338.7" width="4.9" height="25.3" fill="#F85149"/><rect x="464.8" y="341" width="4.9" height="23" fill="#3FB950"/><rect x="472" y="337.2" width="4.9" height="26.8" fill="#3FB950"/><rect x="479.2" y="338.3" width="4.9" height="25.7" fill="#3FB950"/><rect x="486.4" y="338.4" width="4.9" height="25.6" fill="#3FB950"/><rect x="493.6" y="337.7" width="4.9" height="26.3" fill="#F85149"/><rect x="500.8" y="338.4" width="4.9" height="25.6" fill="#F85149"/><rect x="508" y="341.2" width="4.9" height="22.8" fill="#F85149"/><rect x="515.2" y="336.4" width="4.9" height="27.6" fill="#F85149"/><rect x="522.4" y="337.8" width="4.9" height="26.2" fill="#F85149"/><rect x="529.6" y="340.3" width="4.9" height="23.7" fill="#F85149"/><rect x="536.8" y="336.7" width="4.9" height="27.3" fill="#F85149"/><rect x="544" y="341.6" width="4.9" height="22.4" fill="#F85149"/><rect x="551.2" y="343.3" width="4.9" height="20.7" fill="#F85149"/><rect x="558.4" y="331.2" width="4.9" height="32.8" fill="#3FB950"/><rect x="565.6" y="337.5" width="4.9" height="26.5" fill="#3FB950"/><rect x="572.8" y="337.6" width="4.9" height="26.4" fill="#F85149"/><rect x="580" y="339.9" width="4.9" height="24.1" fill="#3FB950"/><rect x="587.2" y="342.9" width="4.9" height="21.1" fill="#F85149"/><rect x="594.4" y="337.8" width="4.9" height="26.2" fill="#3FB950"/><rect x="601.6" y="336.8" width="4.9" height="27.2" fill="#3FB950"/><rect x="608.8" y="339.6" width="4.9" height="24.4" fill="#F85149"/><rect x="616" y="338.1" width="4.9" height="25.9" fill="#3FB950"/><rect x="623.2" y="340.3" width="4.9" height="23.7" fill="#3FB950"/><rect x="630.4" y="342" width="4.9" height="22" fill="#3FB950"/><rect x="637.6" y="338.4" width="4.9" height="25.6" fill="#F85149"/><rect x="644.8" y="337.5" width="4.9" height="26.5" fill="#F85149"/><rect x="652" y="339.8" width="4.9" height="24.2" fill="#F85149"/></g><g stroke-width="1.2"><line x1="13.6" y1="47.9" x2="13.6" y2="58.4" stroke="#3FB950"/><line x1="20.8" y1="48.9" x2="20.8" y2="54.7" stroke="#F85149"/><line x1="28" y1="48.3" x2="28" y2="58.4" stroke="#F85149"/><line x1="35.2" y1="55.3" x2="35.2" y2="59.1" stroke="#F85149"/><line x1="42.4" y1="53.6" x2="42.4" y2="61.6" stroke="#F85149"/><line x1="49.6" y1="50.2" x2="49.6" y2="62.7" stroke="#3FB950"/><line x1="56.8" y1="53.7" x2="56.8" y2="61.5" stroke="#F85149"/><line x1="64" y1="56.1" x2="64" y2="66.4" stroke="#F85149"/><line x1="71.2" y1="61.8" x2="71.2" y2="72.2" stroke="#F85149"/><line x1="78.4" y1="67.1" x2="78.4" y2="73.1" stroke="#F85149"/><line x1="85.6" y1="61.7" x2="85.6" y2="70.9" stroke="#3FB950"/><line x1="92.8" y1="57.3" x2="92.8" y2="69" stroke="#3FB950"/><line x1="100" y1="59" x2="100" y2="63.9" stroke="#3FB950"/><line x1="107.2" y1="55.3" x2="107.2" y2="64.1" stroke="#F85149"/><line x1="114.4" y1="58.4" x2="114.4" y2="66.1" stroke="#F85149"/><line x1="121.6" y1="60.3" x2="121.6" y2="75.1" stroke="#F85149"/><line x1="128.8" y1="67" x2="128.8" y2="73.7" stroke="#3FB950"/><line x1="136" y1="67.1" x2="136" y2="72.8" stroke="#3FB950"/><line x1="143.2" y1="68.7" x2="143.2" y2="78" stroke="#F85149"/><line x1="150.4" y1="69.7" x2="150.4" y2="79.5" stroke="#3FB950"/><line x1="157.6" y1="71.3" x2="157.6" y2="80.8" stroke="#F85149"/><line x1="164.8" y1="74.2" x2="164.8" y2="83.6" stroke="#F85149"/><line x1="172" y1="81.5" x2="172" y2="88.4" stroke="#F85149"/><line x1="179.2" y1="84.3" x2="179.2" y2="88.4" stroke="#3FB950"/><line x1="186.4" y1="83.1" x2="186.4" y2="90.7" stroke="#F85149"/><line x1="193.6" y1="83" x2="193.6" y2="89.8" stroke="#3FB950"/><line x1="200.8" y1="83.7" x2="200.8" y2="93.4" stroke="#F85149"/><line x1="208" y1="85.3" x2="208" y2="93.4" stroke="#F85149"/><line x1="215.2" y1="87.2" x2="215.2" y2="95.6" stroke="#F85149"/><line x1="222.4" y1="88.7" x2="222.4" y2="100.4" stroke="#F85149"/><line x1="229.6" y1="93.9" x2="229.6" y2="101.8" stroke="#3FB950"/><line x1="236.8" y1="95.1" x2="236.8" y2="102.5" stroke="#F85149"/><line x1="244" y1="96.1" x2="244" y2="109.5" stroke="#F85149"/><line x1="251.2" y1="102.5" x2="251.2" y2="115.9" stroke="#F85149"/><line x1="258.4" y1="102.9" x2="258.4" y2="113.4" stroke="#3FB950"/><line x1="265.6" y1="103" x2="265.6" y2="110.9" stroke="#3FB950"/><line x1="272.8" y1="103.5" x2="272.8" y2="108.1" stroke="#F85149"/><line x1="280" y1="102.8" x2="280" y2="113.2" stroke="#F85149"/><line x1="287.2" y1="106.5" x2="287.2" y2="118.9" stroke="#F85149"/><line x1="294.4" y1="111.5" x2="294.4" y2="119" stroke="#3FB950"/><line x1="301.6" y1="107.9" x2="301.6" y2="118.1" stroke="#3FB950"/><line x1="308.8" y1="111.3" x2="308.8" y2="122.3" stroke="#F85149"/><line x1="316" y1="114.6" x2="316" y2="119.4" stroke="#F85149"/><line x1="323.2" y1="116.3" x2="323.2" y2="126.2" stroke="#F85149"/><line x1="330.4" y1="119.9" x2="330.4" y2="129.7" stroke="#F85149"/><line x1="337.6" y1="124" x2="337.6" y2="132.7" stroke="#F85149"/><line x1="344.8" y1="125.1" x2="344.8" y2="132.7" stroke="#3FB950"/><line x1="352" y1="122.4" x2="352" y2="137.5" stroke="#F85149"/><line x1="359.2" y1="131.8" x2="359.2" y2="139.6" stroke="#F85149"/><line x1="366.4" y1="134.4" x2="366.4" y2="141.3" stroke="#F85149"/><line x1="373.6" y1="131.5" x2="373.6" y2="140.2" stroke="#3FB950"/><line x1="380.8" y1="131.1" x2="380.8" y2="143.2" stroke="#F85149"/><line x1="388" y1="138.8" x2="388" y2="146.6" stroke="#F85149"/><line x1="395.2" y1="138.6" x2="395.2" y2="150" stroke="#F85149"/><line x1="402.4" y1="136.2" x2="402.4" y2="149.5" stroke="#3FB950"/><line x1="409.6" y1="137.7" x2="409.6" y2="145.3" stroke="#F85149"/><line x1="416.8" y1="165.6" x2="416.8" y2="221.6" stroke="#F85149"/><line x1="424" y1="203.4" x2="424" y2="218.1" stroke="#3FB950"/><line x1="431.2" y1="201.7" x2="431.2" y2="222.4" stroke="#3FB950"/><line x1="438.4" y1="205.3" x2="438.4" y2="216.8" stroke="#F85149"/><line x1="445.6" y1="197.8" x2="445.6" y2="228.3" stroke="#F85149"/><line x1="452.8" y1="214.6" x2="452.8" y2="244.3" stroke="#F85149"/><line x1="460" y1="230" x2="460" y2="250.3" stroke="#F85149"/><line x1="467.2" y1="228.6" x2="467.2" y2="242.1" stroke="#3FB950"/><line x1="474.4" y1="217.4" x2="474.4" y2="244.1" stroke="#3FB950"/><line x1="481.6" y1="206.4" x2="481.6" y2="232.2" stroke="#3FB950"/><line x1="488.8" y1="194.8" x2="488.8" y2="217" stroke="#3FB950"/><line x1="496" y1="191.1" x2="496" y2="218.9" stroke="#F85149"/><line x1="503.2" y1="206" x2="503.2" y2="221" stroke="#F85149"/><line x1="510.4" y1="211.3" x2="510.4" y2="228.1" stroke="#F85149"/><line x1="517.6" y1="220.6" x2="517.6" y2="232.2" stroke="#F85149"/><line x1="524.8" y1="221.6" x2="524.8" y2="240" stroke="#F85149"/><line x1="532" y1="229" x2="532" y2="251.8" stroke="#F85149"/><line x1="539.2" y1="233.9" x2="539.2" y2="262.8" stroke="#F85149"/><line x1="546.4" y1="251.5" x2="546.4" y2="265.4" stroke="#F85149"/><line x1="553.6" y1="253.1" x2="553.6" y2="273.2" stroke="#F85149"/><line x1="560.8" y1="260.2" x2="560.8" y2="276.2" stroke="#3FB950"/><line x1="568" y1="237.4" x2="568" y2="276.4" stroke="#3FB950"/><line x1="575.2" y1="242" x2="575.2" y2="255.6" stroke="#F85149"/><line x1="582.4" y1="239.8" x2="582.4" y2="257" stroke="#3FB950"/><line x1="589.6" y1="245.9" x2="589.6" y2="258.6" stroke="#F85149"/><line x1="596.8" y1="227.3" x2="596.8" y2="259.6" stroke="#3FB950"/><line x1="604" y1="213.7" x2="604" y2="245.5" stroke="#3FB950"/><line x1="611.2" y1="207.5" x2="611.2" y2="236.7" stroke="#F85149"/><line x1="618.4" y1="210.6" x2="618.4" y2="237.6" stroke="#3FB950"/><line x1="625.6" y1="205.9" x2="625.6" y2="225.9" stroke="#3FB950"/><line x1="632.8" y1="194.3" x2="632.8" y2="217" stroke="#3FB950"/><line x1="640" y1="194.8" x2="640" y2="220.3" stroke="#F85149"/><line x1="647.2" y1="207.4" x2="647.2" y2="232.4" stroke="#F85149"/><line x1="654.4" y1="218.6" x2="654.4" y2="237.4" stroke="#F85149"/></g><g><rect x="11.2" y="50.1" width="4.9" height="5.8" fill="#3FB950"/><rect x="18.4" y="50.1" width="4.9" height="1.2" fill="#F85149"/><rect x="25.6" y="51.1" width="4.9" height="5.4" fill="#F85149"/><rect x="32.8" y="56.5" width="4.9" height="1.3" fill="#F85149"/><rect x="40" y="57.8" width="4.9" height="1.2" fill="#F85149"/><rect x="47.2" y="54.5" width="4.9" height="4.3" fill="#3FB950"/><rect x="54.4" y="54.5" width="4.9" height="6" fill="#F85149"/><rect x="61.6" y="60.4" width="4.9" height="2.6" fill="#F85149"/><rect x="68.8" y="63" width="4.9" height="5" fill="#F85149"/><rect x="76" y="68" width="4.9" height="1.7" fill="#F85149"/><rect x="83.2" y="66" width="4.9" height="3.7" fill="#3FB950"/><rect x="90.4" y="61.2" width="4.9" height="4.8" fill="#3FB950"/><rect x="97.6" y="59.8" width="4.9" height="1.5" fill="#3FB950"/><rect x="104.8" y="59.8" width="4.9" height="1.5" fill="#F85149"/><rect x="112" y="61.3" width="4.9" height="2.9" fill="#F85149"/><rect x="119.2" y="64.2" width="4.9" height="7.7" fill="#F85149"/><rect x="126.4" y="71.5" width="4.9" height="1.2" fill="#3FB950"/><rect x="133.6" y="71" width="4.9" height="1.2" fill="#3FB950"/><rect x="140.8" y="71" width="4.9" height="5.5" fill="#F85149"/><rect x="148" y="74.2" width="4.9" height="2.2" fill="#3FB950"/><rect x="155.2" y="74.2" width="4.9" height="2.8" fill="#F85149"/><rect x="162.4" y="77" width="4.9" height="5.2" fill="#F85149"/><rect x="169.6" y="82.2" width="4.9" height="4.8" fill="#F85149"/><rect x="176.8" y="85.2" width="4.9" height="1.8" fill="#3FB950"/><rect x="184" y="85.2" width="4.9" height="1.7" fill="#F85149"/><rect x="191.2" y="85.3" width="4.9" height="1.6" fill="#3FB950"/><rect x="198.4" y="85.3" width="4.9" height="4.2" fill="#F85149"/><rect x="205.6" y="89.5" width="4.9" height="2.2" fill="#F85149"/><rect x="212.8" y="91.7" width="4.9" height="1.2" fill="#F85149"/><rect x="220" y="92.8" width="4.9" height="4.7" fill="#F85149"/><rect x="227.2" y="97.3" width="4.9" height="1.2" fill="#3FB950"/><rect x="234.4" y="97.3" width="4.9" height="2.1" fill="#F85149"/><rect x="241.6" y="99.4" width="4.9" height="6.6" fill="#F85149"/><rect x="248.8" y="106" width="4.9" height="5.6" fill="#F85149"/><rect x="256" y="107.3" width="4.9" height="4.3" fill="#3FB950"/><rect x="263.2" y="106.1" width="4.9" height="1.3" fill="#3FB950"/><rect x="270.4" y="106.1" width="4.9" height="1.2" fill="#F85149"/><rect x="277.6" y="106.9" width="4.9" height="1.9" fill="#F85149"/><rect x="284.8" y="108.8" width="4.9" height="5.9" fill="#F85149"/><rect x="292" y="114.1" width="4.9" height="1.2" fill="#3FB950"/><rect x="299.2" y="112.3" width="4.9" height="1.8" fill="#3FB950"/><rect x="306.4" y="112.3" width="4.9" height="5.7" fill="#F85149"/><rect x="313.6" y="118.1" width="4.9" height="1.2" fill="#F85149"/><rect x="320.8" y="118.5" width="4.9" height="4" fill="#F85149"/><rect x="328" y="122.5" width="4.9" height="4.9" fill="#F85149"/><rect x="335.2" y="127.3" width="4.9" height="1.5" fill="#F85149"/><rect x="342.4" y="126.9" width="4.9" height="1.9" fill="#3FB950"/><rect x="349.6" y="126.9" width="4.9" height="7.3" fill="#F85149"/><rect x="356.8" y="134.2" width="4.9" height="1.7" fill="#F85149"/><rect x="364" y="135.8" width="4.9" height="1.4" fill="#F85149"/><rect x="371.2" y="134.1" width="4.9" height="3.2" fill="#3FB950"/><rect x="378.4" y="134.1" width="4.9" height="5.6" fill="#F85149"/><rect x="385.6" y="139.7" width="4.9" height="2.7" fill="#F85149"/><rect x="392.8" y="142.4" width="4.9" height="3.7" fill="#F85149"/><rect x="400" y="139.4" width="4.9" height="6.7" fill="#3FB950"/><rect x="407.2" y="139.4" width="4.9" height="3.3" fill="#F85149"/><rect x="414.4" y="169.1" width="4.9" height="47.1" fill="#F85149"/><rect x="421.6" y="212.2" width="4.9" height="3.9" fill="#3FB950"/><rect x="428.8" y="206.6" width="4.9" height="5.7" fill="#3FB950"/><rect x="436" y="206.6" width="4.9" height="1.9" fill="#F85149"/><rect x="443.2" y="208.5" width="4.9" height="13.8" fill="#F85149"/><rect x="450.4" y="222.3" width="4.9" height="13.7" fill="#F85149"/><rect x="457.6" y="236" width="4.9" height="4.2" fill="#F85149"/><rect x="464.8" y="235.6" width="4.9" height="4.6" fill="#3FB950"/><rect x="472" y="223.8" width="4.9" height="11.8" fill="#3FB950"/><rect x="479.2" y="213.8" width="4.9" height="10" fill="#3FB950"/><rect x="486.4" y="197" width="4.9" height="16.8" fill="#3FB950"/><rect x="493.6" y="197" width="4.9" height="13" fill="#F85149"/><rect x="500.8" y="210" width="4.9" height="9.2" fill="#F85149"/><rect x="508" y="219.3" width="4.9" height="8.1" fill="#F85149"/><rect x="515.2" y="227.4" width="4.9" height="1.2" fill="#F85149"/><rect x="522.4" y="227.7" width="4.9" height="4.3" fill="#F85149"/><rect x="529.6" y="232" width="4.9" height="11.5" fill="#F85149"/><rect x="536.8" y="243.5" width="4.9" height="12.8" fill="#F85149"/><rect x="544" y="256.3" width="4.9" height="3.8" fill="#F85149"/><rect x="551.2" y="260.1" width="4.9" height="8.2" fill="#F85149"/><rect x="558.4" y="266.3" width="4.9" height="2" fill="#3FB950"/><rect x="565.6" y="246.1" width="4.9" height="20.3" fill="#3FB950"/><rect x="572.8" y="246.1" width="4.9" height="1.2" fill="#F85149"/><rect x="580" y="247.1" width="4.9" height="1.2" fill="#3FB950"/><rect x="587.2" y="247.1" width="4.9" height="6.8" fill="#F85149"/><rect x="594.4" y="235.7" width="4.9" height="18.1" fill="#3FB950"/><rect x="601.6" y="217.8" width="4.9" height="18" fill="#3FB950"/><rect x="608.8" y="217.8" width="4.9" height="10.9" fill="#F85149"/><rect x="616" y="217.5" width="4.9" height="11.2" fill="#3FB950"/><rect x="623.2" y="214" width="4.9" height="3.5" fill="#3FB950"/><rect x="630.4" y="201.5" width="4.9" height="12.4" fill="#3FB950"/><rect x="637.6" y="201.5" width="4.9" height="9.7" fill="#F85149"/><rect x="644.8" y="211.2" width="4.9" height="14.1" fill="#F85149"/><rect x="652" y="225.3" width="4.9" height="10.4" fill="#F85149"/></g><polyline points="78.4,59 85.6,60.6 92.8,61.6 100,61.9 107.2,62.3 114.4,62.8 121.6,64.6 128.8,65.7 136,66.5 143.2,67.3 150.4,67.8 157.6,68.9 164.8,71 172,73.7 179.2,76.1 186.4,78.3 193.6,79.7 200.8,81.5 208,83.6 215.2,85.2 222.4,87.5 229.6,89.5 236.8,91.3 244,93.2 251.2,95.8 258.4,97.9 265.6,99.9 272.8,101.7 280,103.4 287.2,105.6 294.4,107.2 301.6,108.7 308.8,110.6 316,111.8 323.2,112.9 330.4,114.9 337.6,117.2 344.8,119.2 352,121.7 359.2,123.9 366.4,126.2 373.6,128.3 380.8,130.5 388,132.9 395.2,135.2 402.4,136.4 409.6,137.8 416.8,146.8 424,154.6 431.2,161.6 438.4,168.8 445.6,177.6 452.8,187.2 460,197 467.2,206 474.4,214.4 481.6,221.5 488.8,219.6 496,219.4 503.2,220.7 510.4,222.5 517.6,223.1 524.8,222.7 532,223 539.2,225.1 546.4,228.7 553.6,234.1 560.8,241.1 568,244.7 575.2,247.5 582.4,249.5 589.6,252.1 596.8,252.4 604,249.9 611.2,247.1 618.4,242.9 625.6,237.4 632.8,230.9 640,227.5 647.2,225.3 654.4,224.1" fill="none" stroke="#E3CF9A" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round"/><g font-family="JetBrains Mono, monospace" font-size="16" fill="#E3CF9A"><line x1="172" y1="47.5" x2="172" y2="77.5" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 172 47.5 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="172" y="41.5" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">10-Q</text><line x1="416.8" y1="131.6" x2="416.8" y2="161.6" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 416.8 131.6 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="416.8" y="125.6" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">Amendment</text><line x1="560.8" y1="226.2" x2="560.8" y2="256.2" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 560.8 226.2 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="560.8" y="220.2" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">Exchange offer</text></g></svg>
+<!-- credx-chart:end -->
+            <!-- credx-chart-sm:start -->
+<svg class="chart chart--sm" viewBox="0 0 360 300" role="img" aria-label="Illustrative chart: a bond's price drifting, then gapping down, with filing markers" xmlns="http://www.w3.org/2000/svg"><g stroke="#C9A54C" stroke-opacity="0.08" stroke-width="1"><line x1="10" y1="218.1" x2="320" y2="218.1"/><line x1="10" y1="188.1" x2="320" y2="188.1"/><line x1="10" y1="158.1" x2="320" y2="158.1"/><line x1="10" y1="128.1" x2="320" y2="128.1"/><line x1="10" y1="98" x2="320" y2="98"/><line x1="10" y1="68" x2="320" y2="68"/><line x1="10" y1="38" x2="320" y2="38"/></g><g font-family="JetBrains Mono, monospace" font-size="14" fill="#9C9890"><text x="328" y="222.8">70</text><text x="328" y="192.8">75</text><text x="328" y="162.8">80</text><text x="328" y="132.8">85</text><text x="328" y="102.7">90</text><text x="328" y="72.7">95</text><text x="328" y="42.7">100</text></g><g opacity="0.55"><rect x="11.1" y="269" width="4.7" height="15" fill="#3FB950"/><rect x="18" y="268.2" width="4.7" height="15.8" fill="#F85149"/><rect x="24.9" y="267" width="4.7" height="17" fill="#F85149"/><rect x="31.8" y="265.3" width="4.7" height="18.7" fill="#F85149"/><rect x="38.7" y="267.9" width="4.7" height="16.1" fill="#F85149"/><rect x="45.5" y="266.6" width="4.7" height="17.4" fill="#3FB950"/><rect x="52.4" y="269.1" width="4.7" height="14.9" fill="#F85149"/><rect x="59.3" y="266.1" width="4.7" height="17.9" fill="#F85149"/><rect x="66.2" y="266.4" width="4.7" height="17.6" fill="#F85149"/><rect x="73.1" y="267.9" width="4.7" height="16.1" fill="#F85149"/><rect x="80" y="265.5" width="4.7" height="18.5" fill="#3FB950"/><rect x="86.9" y="263.2" width="4.7" height="20.8" fill="#3FB950"/><rect x="93.8" y="265.4" width="4.7" height="18.6" fill="#F85149"/><rect x="100.7" y="267.9" width="4.7" height="16.1" fill="#F85149"/><rect x="107.5" y="265.9" width="4.7" height="18.1" fill="#F85149"/><rect x="114.4" y="268.2" width="4.7" height="15.8" fill="#F85149"/><rect x="121.3" y="269.2" width="4.7" height="14.8" fill="#F85149"/><rect x="128.2" y="265.3" width="4.7" height="18.7" fill="#F85149"/><rect x="135.1" y="265.2" width="4.7" height="18.8" fill="#F85149"/><rect x="142" y="265.9" width="4.7" height="18.1" fill="#3FB950"/><rect x="148.9" y="266.2" width="4.7" height="17.8" fill="#F85149"/><rect x="155.8" y="265.7" width="4.7" height="18.3" fill="#F85149"/><rect x="162.7" y="268.1" width="4.7" height="15.9" fill="#F85149"/><rect x="169.5" y="269.2" width="4.7" height="14.8" fill="#3FB950"/><rect x="176.4" y="267.5" width="4.7" height="16.5" fill="#F85149"/><rect x="183.3" y="266.3" width="4.7" height="17.7" fill="#F85149"/><rect x="190.2" y="267.9" width="4.7" height="16.1" fill="#F85149"/><rect x="197.1" y="265.9" width="4.7" height="18.1" fill="#F85149"/><rect x="204" y="228.1" width="4.7" height="55.9" fill="#F85149"/><rect x="210.9" y="254.2" width="4.7" height="29.8" fill="#F85149"/><rect x="217.8" y="256.6" width="4.7" height="27.4" fill="#3FB950"/><rect x="224.7" y="259.6" width="4.7" height="24.4" fill="#F85149"/><rect x="231.5" y="260" width="4.7" height="24" fill="#3FB950"/><rect x="238.4" y="261.7" width="4.7" height="22.3" fill="#3FB950"/><rect x="245.3" y="263" width="4.7" height="21" fill="#F85149"/><rect x="252.2" y="263" width="4.7" height="21" fill="#F85149"/><rect x="259.1" y="263.1" width="4.7" height="20.9" fill="#F85149"/><rect x="266" y="263.2" width="4.7" height="20.8" fill="#F85149"/><rect x="272.9" y="260.1" width="4.7" height="23.9" fill="#3FB950"/><rect x="279.8" y="267.2" width="4.7" height="16.8" fill="#3FB950"/><rect x="286.7" y="266.7" width="4.7" height="17.3" fill="#3FB950"/><rect x="293.5" y="267.8" width="4.7" height="16.2" fill="#F85149"/><rect x="300.4" y="265.7" width="4.7" height="18.3" fill="#F85149"/><rect x="307.3" y="263.9" width="4.7" height="20.1" fill="#3FB950"/><rect x="314.2" y="264.9" width="4.7" height="19.1" fill="#3FB950"/></g><g stroke-width="1.2"><line x1="13.4" y1="46.6" x2="13.4" y2="55.7" stroke="#3FB950"/><line x1="20.3" y1="47.4" x2="20.3" y2="53" stroke="#F85149"/><line x1="27.2" y1="47.4" x2="27.2" y2="57" stroke="#F85149"/><line x1="34.1" y1="54.3" x2="34.1" y2="58.7" stroke="#F85149"/><line x1="41" y1="53.9" x2="41" y2="62" stroke="#F85149"/><line x1="47.9" y1="53.4" x2="47.9" y2="63" stroke="#3FB950"/><line x1="54.8" y1="56.5" x2="54.8" y2="64.5" stroke="#F85149"/><line x1="61.7" y1="59.9" x2="61.7" y2="70.2" stroke="#F85149"/><line x1="68.6" y1="66.2" x2="68.6" y2="76.6" stroke="#F85149"/><line x1="75.4" y1="72.2" x2="75.4" y2="78.8" stroke="#F85149"/><line x1="82.3" y1="70.4" x2="82.3" y2="76.9" stroke="#3FB950"/><line x1="89.2" y1="67.9" x2="89.2" y2="76.7" stroke="#3FB950"/><line x1="96.1" y1="70.7" x2="96.1" y2="73.9" stroke="#F85149"/><line x1="103" y1="67.6" x2="103" y2="76.8" stroke="#F85149"/><line x1="109.9" y1="71.8" x2="109.9" y2="79.9" stroke="#F85149"/><line x1="116.8" y1="74.9" x2="116.8" y2="89.1" stroke="#F85149"/><line x1="123.7" y1="82.4" x2="123.7" y2="89" stroke="#F85149"/><line x1="130.6" y1="84.1" x2="130.6" y2="89.5" stroke="#F85149"/><line x1="137.4" y1="86.5" x2="137.4" y2="96" stroke="#F85149"/><line x1="144.3" y1="90.2" x2="144.3" y2="97.3" stroke="#3FB950"/><line x1="151.2" y1="91.6" x2="151.2" y2="101.3" stroke="#F85149"/><line x1="158.1" y1="95.6" x2="158.1" y2="105.2" stroke="#F85149"/><line x1="165" y1="103.3" x2="165" y2="110.7" stroke="#F85149"/><line x1="171.9" y1="108.7" x2="171.9" y2="110.7" stroke="#3FB950"/><line x1="178.8" y1="107.7" x2="178.8" y2="115.7" stroke="#F85149"/><line x1="185.7" y1="110.4" x2="185.7" y2="115" stroke="#F85149"/><line x1="192.6" y1="111" x2="192.6" y2="120.9" stroke="#F85149"/><line x1="199.4" y1="116.1" x2="199.4" y2="128.4" stroke="#F85149"/><line x1="206.3" y1="146.7" x2="206.3" y2="196.7" stroke="#F85149"/><line x1="213.2" y1="182.3" x2="213.2" y2="199.6" stroke="#F85149"/><line x1="220.1" y1="180.1" x2="220.1" y2="199.4" stroke="#3FB950"/><line x1="227" y1="180.7" x2="227" y2="198" stroke="#F85149"/><line x1="233.9" y1="190.5" x2="233.9" y2="196.9" stroke="#3FB950"/><line x1="240.8" y1="168.2" x2="240.8" y2="196.4" stroke="#3FB950"/><line x1="247.7" y1="170" x2="247.7" y2="191.9" stroke="#F85149"/><line x1="254.6" y1="181.1" x2="254.6" y2="189.8" stroke="#F85149"/><line x1="261.4" y1="179.2" x2="261.4" y2="190.3" stroke="#F85149"/><line x1="268.3" y1="180.3" x2="268.3" y2="200.6" stroke="#F85149"/><line x1="275.2" y1="184.8" x2="275.2" y2="198.9" stroke="#3FB950"/><line x1="282.1" y1="180.8" x2="282.1" y2="193.8" stroke="#3FB950"/><line x1="289" y1="177.8" x2="289" y2="194.7" stroke="#3FB950"/><line x1="295.9" y1="181.3" x2="295.9" y2="195.4" stroke="#F85149"/><line x1="302.8" y1="183.6" x2="302.8" y2="207.1" stroke="#F85149"/><line x1="309.7" y1="195.9" x2="309.7" y2="203.9" stroke="#3FB950"/><line x1="316.6" y1="185.2" x2="316.6" y2="198.3" stroke="#3FB950"/></g><g><rect x="11.1" y="48.5" width="4.7" height="5" fill="#3FB950"/><rect x="18" y="48.5" width="4.7" height="1.3" fill="#F85149"/><rect x="24.9" y="49.8" width="4.7" height="5.6" fill="#F85149"/><rect x="31.8" y="55.4" width="4.7" height="2.1" fill="#F85149"/><rect x="38.7" y="57.5" width="4.7" height="2" fill="#F85149"/><rect x="45.5" y="57.1" width="4.7" height="2.5" fill="#3FB950"/><rect x="52.4" y="57.1" width="4.7" height="6.5" fill="#F85149"/><rect x="59.3" y="63.6" width="4.7" height="3.6" fill="#F85149"/><rect x="66.2" y="67.2" width="4.7" height="5.7" fill="#F85149"/><rect x="73.1" y="72.9" width="4.7" height="2.9" fill="#F85149"/><rect x="80" y="74.1" width="4.7" height="1.8" fill="#3FB950"/><rect x="86.9" y="71.4" width="4.7" height="2.7" fill="#3FB950"/><rect x="93.8" y="71.4" width="4.7" height="1.2" fill="#F85149"/><rect x="100.7" y="71.5" width="4.7" height="2.8" fill="#F85149"/><rect x="107.5" y="74.3" width="4.7" height="4" fill="#F85149"/><rect x="114.4" y="78.3" width="4.7" height="8.1" fill="#F85149"/><rect x="121.3" y="86.4" width="4.7" height="1.2" fill="#F85149"/><rect x="128.2" y="87.5" width="4.7" height="1.2" fill="#F85149"/><rect x="135.1" y="88.5" width="4.7" height="6.2" fill="#F85149"/><rect x="142" y="94.2" width="4.7" height="1.2" fill="#3FB950"/><rect x="148.9" y="94.2" width="4.7" height="3.8" fill="#F85149"/><rect x="155.8" y="98" width="4.7" height="5.9" fill="#F85149"/><rect x="162.7" y="104" width="4.7" height="5.6" fill="#F85149"/><rect x="169.5" y="109.5" width="4.7" height="1.2" fill="#3FB950"/><rect x="176.4" y="109.5" width="4.7" height="2.9" fill="#F85149"/><rect x="183.3" y="112.4" width="4.7" height="1.2" fill="#F85149"/><rect x="190.2" y="112.5" width="4.7" height="5.1" fill="#F85149"/><rect x="197.1" y="117.5" width="4.7" height="9" fill="#F85149"/><rect x="204" y="149.6" width="4.7" height="40.9" fill="#F85149"/><rect x="210.9" y="190.5" width="4.7" height="3.5" fill="#F85149"/><rect x="217.8" y="188.7" width="4.7" height="5.3" fill="#3FB950"/><rect x="224.7" y="188.7" width="4.7" height="5.4" fill="#F85149"/><rect x="231.5" y="193.8" width="4.7" height="1.2" fill="#3FB950"/><rect x="238.4" y="177.1" width="4.7" height="16.7" fill="#3FB950"/><rect x="245.3" y="177.1" width="4.7" height="8.7" fill="#F85149"/><rect x="252.2" y="185.9" width="4.7" height="2.2" fill="#F85149"/><rect x="259.1" y="188" width="4.7" height="1.2" fill="#F85149"/><rect x="266" y="188.3" width="4.7" height="7.1" fill="#F85149"/><rect x="272.9" y="192.3" width="4.7" height="3.1" fill="#3FB950"/><rect x="279.8" y="187.9" width="4.7" height="4.4" fill="#3FB950"/><rect x="286.7" y="185.2" width="4.7" height="2.6" fill="#3FB950"/><rect x="293.5" y="185.2" width="4.7" height="2.8" fill="#F85149"/><rect x="300.4" y="188" width="4.7" height="13.8" fill="#F85149"/><rect x="307.3" y="196.9" width="4.7" height="4.9" fill="#3FB950"/><rect x="314.2" y="188.6" width="4.7" height="8.2" fill="#3FB950"/></g><polyline points="75.4,60.8 82.3,63.3 89.2,65.5 96.1,67.1 103,68.8 109.9,70.6 116.8,73.6 123.7,75.9 130.6,78.1 137.4,80.2 144.3,82.1 151.2,84.5 158.1,87.7 165,91.5 171.9,95 178.8,98.5 185.7,101.1 192.6,104.1 199.4,107.9 206.3,117.5 213.2,127.5 220.1,136.5 227,145.5 233.9,154 240.8,160.7 247.7,168.1 254.6,175.6 261.4,182.7 268.3,189.6 275.2,189.8 282.1,189.2 289,188.8 295.9,188.2 302.8,189 309.7,191 316.6,191.2" fill="none" stroke="#E3CF9A" stroke-opacity="0.7" stroke-width="1.5" stroke-linejoin="round"/><g font-family="JetBrains Mono, monospace" font-size="14" fill="#E3CF9A"><line x1="89.2" y1="33.9" x2="89.2" y2="63.9" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 89.2 33.9 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="89.2" y="27.9" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">10-Q</text><line x1="206.3" y1="112.7" x2="206.3" y2="142.7" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 206.3 112.7 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="206.3" y="106.7" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">Amendment</text><line x1="275.2" y1="150.8" x2="275.2" y2="180.8" stroke="#E3CF9A" stroke-width="1.2"/><path d="M 275.2 150.8 h 9 l -3 3.5 l 3 3.5 h -9 z" fill="#E3CF9A"/><text x="275.2" y="144.8" text-anchor="middle" stroke="#141416" stroke-width="3" paint-order="stroke">Exchange offer</text></g></svg>
+<!-- credx-chart-sm:end -->
+          </figure>
+        </article>
+
+        <!-- Andy's -->
+        <article class="proj proj--fig" id="andys">
+          <div class="proj__head">
+            <p class="proj__tag"><i></i><i class="l-make"></i>Engineering · Making</p>
+            <h3 data-stop="minor">Four Nights at Andy's</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                A horror-tinged roguelike set inside a circuit board, built in Java Swing as my CIS 1200 final project,
+                with later additions (like porting to the web). You're trapped on a PCB and something is hunting you in
+                a procedurally generated map full of real electrical components and "nanomatronic" enemies.
+                The generator places components, such as batteries, capacitors, inductors, or op-amps, from a seed, and
+                then wires the ports together with (now) a more complex A* router. I drew the pixel art myself, which
+                was my first time, but I had a lot of fun with it! The soundtrack is still a work in progress too!
+              </p>
+            </div>
+            <ul class="chips reveal"><li>Java</li><li>Swing</li><li>A* routing</li><li>Procedural generation</li><li>Pixel art</li></ul>
+            <div class="proj__actions reveal">
+              <a class="btn btn--solid" href="https://game.hudsonjimenez.dev" target="_blank" rel="noopener">▶ Play in browser</a>
+            </div>
+          </div>
+          <figure class="proj__fig reveal">
+            <img src="assets/img/andys-thumbnail.png" alt="Gameplay screenshot: a procedurally generated circuit-board level on Night 1." width="1200" height="672" loading="lazy">
+            <figcaption>A GENERATED LEVEL.</figcaption>
+          </figure>
+        </article>
+
+        <!-- ESE 1110 -->
+        <article class="proj proj--fig" id="drumsticks">
+          <div class="proj__head">
+            <p class="proj__tag"><i></i><i class="l-make"></i>Engineering · Making</p>
+            <h3 data-stop="minor">Virtual drum sticks</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                Our ESE 1110 final project: drum sticks that play without hitting anything. Each stick carries its own
+                IMU, so a downward swing that stops sharply in mid-air reads as a hit. No pads, no surface, no contact.
+                A small LED strip on the stick shows how hard you played. An Arduino Nano with a built-in 9-axis IMU (accelerometer, gyroscope, and magnetometer) handles the sensing.
+              </p>
+              <p>
+                I designed a 3D-printed chassis in CAD. It houses the chip and the battery compartment while
+                still surviving being swung hard, and opens up to change batteries. Even the wire management was a
+                design consideration, with a smaller chamber in between two larger compartments.
+              </p>
+            </div>
+            <ul class="chips reveal"><li>CAD</li><li>3D printing</li><li>IMU</li><li>Embedded</li><li>Team of 4</li></ul>
+          </div>
+          <figure class="proj__fig reveal">
+            <img src="assets/img/airbeats-cad.png" alt="Wireframe CAD render of the drum stick chassis." width="855" height="695" loading="lazy">
+            <figcaption>CHASSIS CAD.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
+
+    <!-- ============================== 02 PROJECTS ============================== -->
+    <section class="section" id="projects">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num" data-stop="major">02 · Projects</p>
+          <h2 class="reveal">Systems, pipelines, and pitches</h2>
+        </header>
+
+        <article class="proj" id="frc">
+          <div class="proj__head">
+            <p class="proj__tag"><i></i>Engineering</p>
+            <h3 data-stop="minor">FRC Robotics</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                I co-led the maintenance of robot software for team 801 Horsepower last year, which is my biggest
+                public body of code.
+              </p>
+            </div>
+            <div class="proj__actions reveal">
+              <a class="link-arrow" href="https://github.com/HudsonJimenez1" target="_blank" rel="noopener">See the code on GitHub</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="credit-pipeline">
+          <div class="proj__head">
+            <p class="proj__tag"><i class="l-fin"></i>Finance · Engineering</p>
+            <h3 data-stop="minor">Stressed &amp; distressed credit pipeline</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                A pipeline for keeping up with stressed and distressed credits. It pulled Bloomberg coverage of names
+                under pressure, generated LLM summaries, sent them through a human edit pass, and turned them into timely,
+                informed cold outreach.
+              </p>
+            </div>
+            <div class="proj__actions reveal">
+              <a class="link-arrow" href="#credit-pipeline" aria-disabled="true">Write-up coming</a>
+            </div>
+          </div>
+        </article>
+
+        <article class="proj" id="fortinet">
+          <div class="proj__head">
+            <p class="proj__tag"><i class="l-fin"></i>Finance</p>
+            <h3 data-stop="minor">Fortinet stock pitch</h3>
+          </div>
+          <div class="proj__body">
+            <div class="proj__text reveal">
+              <p>
+                An equity pitch on Fortinet (FTNT), catalyzed by the $45B Zscaler acquisition and the relevance of
+                cybersecurity in light of recent attacks in an AI-powered age. Current results show a 50% increase
+                in stock price since the pitch.
+              </p>
+            </div>
+            <div class="proj__actions reveal">
+              <a class="link-arrow" href="#fortinet" aria-disabled="true">PDF coming</a>
+            </div>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section class="section" id="elsewhere">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num" data-stop="major">03 · Elsewhere</p>
+          <h2 class="reveal">Off the board</h2>
+        </header>
+
+        <div class="elsewhere">
+          <figure class="photo reveal" style="margin:0">
+            <img src="assets/img/hudson.jpg" alt="Photo of Hudson Jimenez" width="800" height="800" loading="lazy">
+          </figure>
+          <dl class="facts reveal">
+            <div class="fact">
+              <dt>Education</dt>
+              <dd><strong>University of Pennsylvania, School of Engineering and Applied Science</strong><span>BSE Computer Engineering, submatriculating into an MS in Data Science (target: both within four years). I care about applied data science: the math that ships.</span></dd>
+            </div>
+            <div class="fact">
+              <dt>Clubs</dt>
+              <dd><strong>Wharton Undergraduate Distressed Investment Group</strong><span>Where most of my credit thinking happens: restructurings, liability management, and capital structures under stress.</span></dd>
+            </div>
+            <div class="fact">
+              <dt>Music</dt>
+              <dd><strong>Founded my school's jazz ensemble</strong><span>Nothing relaxes me more than playing jazz piano.</span></dd>
+            </div>
+            <div class="fact">
+              <dt>Languages</dt>
+              <dd><strong>English &amp; Spanish (native) · French (proficient)</strong><span>Python, Java, C++, SQL. Heavy user of agentic coding tools.</span></dd>
+            </div>
+            <div class="fact">
+              <dt>Interests</dt>
+              <dd><strong>Urban design and transit networks</strong></dd>
+            </div>
+            <div class="fact">
+              <dt>Competition</dt>
+              <dd><strong>ACSL team lead</strong><span>American Computer Science League.</span></dd>
+            </div>
+          </dl>
+        </div>
+      </div>
+    </section>
+
+    <!-- ============================== 04 CONTACT ============================== -->
+    <section class="section" id="contact">
+      <div class="wrap">
+        <header class="section__head">
+          <p class="section__num" data-stop="major">04 · Contact</p>
+        </header>
+        <div class="contact">
+          <div class="reveal">
+            <h2 class="contact__big">Let's talk<span>.</span></h2>
+            <p>I'm looking for internships in distressed credit, special situations, and fintech, in Philadelphia or New York.</p>
+          </div>
+          <span class="silk contact__silk">J1 · PIN HEADER</span>
+          <ol class="pins" aria-label="Contact links">
+            <li class="pin-row" data-pad><span class="pin-row__lbl">01 EMAIL</span><a href="mailto:hjimenez@engineering.upenn.edu">hjimenez@engineering.upenn.edu</a></li>
+            <li class="pin-row" data-pad><span class="pin-row__lbl">02 LINKEDIN</span><a href="https://www.linkedin.com/in/hudson-jimenez" target="_blank" rel="noopener">linkedin.com/in/hudson-jimenez</a></li>
+            <li class="pin-row" data-pad><span class="pin-row__lbl">03 GITHUB</span><a href="https://github.com/HudsonJimenez1" target="_blank" rel="noopener">github.com/HudsonJimenez1</a></li>
+            <li class="pin-row" data-pad><span class="pin-row__lbl">04 RESUME</span><a href="resume.pdf">resume.pdf ↓</a></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="wrap footer__inner">
+      <span>© 2026 HUDSON JIMENEZ</span>
+      <span>HAND-ROUTED IN HTML, CSS &amp; SVG · NO FRAMEWORKS</span>
+    </div>
+  </footer>
+
+  <script src="js/circuit-geometry.js"></script>
+  <script src="js/circuit.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>

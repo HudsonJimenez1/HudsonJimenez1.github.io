@@ -1,0 +1,681 @@
+/* ==========================================================================
+   hudsonjimenez.dev — styles
+   Palette: flat gold on near-black. Lines are told apart by weight, dash and
+   tone, never hue. Gold is an accent; body copy is off-white.
+   ========================================================================== */
+
+:root {
+  --bg: #0c0c0d;
+  --board: #0f0f10;
+  --surface: #141416;
+  --surface-2: #1a1a1d;
+  --rule: #2a2822;
+  --rule-soft: #1f1e1b;
+
+  --text: #e8e6e1;
+  --muted: #9c9890;
+  --faint: #6b675f;
+
+  --gold: #c9a54c;
+  --champagne: #e3cf9a;
+  --copper: #b87545;
+  --gold-dim: rgba(201, 165, 76, 0.14);
+
+  --font-sans: "Space Grotesk", ui-sans-serif, system-ui, -apple-system, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, "SFMono-Regular", Consolas, monospace;
+
+  --wrap: 1200px;
+  --gutter: clamp(20px, 4vw, 48px);
+  --radius: 14px;
+  --ease: cubic-bezier(0.22, 0.61, 0.36, 1);
+}
+
+*,
+*::before,
+*::after { box-sizing: border-box; }
+
+html { scroll-behavior: smooth; scroll-padding-top: 80px; }
+
+body {
+  margin: 0;
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-sans);
+  font-size: 17px;
+  line-height: 1.6;
+  -webkit-font-smoothing: antialiased;
+  text-rendering: optimizeLegibility;
+}
+
+img, svg { display: block; max-width: 100%; }
+
+a { color: inherit; text-decoration: none; }
+
+::selection { background: var(--gold); color: var(--bg); }
+
+:focus-visible {
+  outline: 2px solid var(--champagne);
+  outline-offset: 3px;
+  border-radius: 4px;
+}
+
+.wrap {
+  width: 100%;
+  max-width: var(--wrap);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.mono {
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+}
+
+.skip {
+  position: absolute;
+  left: -9999px;
+  top: 8px;
+  z-index: 100;
+  background: var(--gold);
+  color: var(--bg);
+  padding: 8px 14px;
+  border-radius: 6px;
+}
+.skip:focus { left: 8px; }
+
+.todo {
+  font-family: var(--font-mono);
+  font-size: 0.82em;
+  color: var(--copper);
+  background: rgba(184, 117, 69, 0.1);
+  border: 1px dashed rgba(184, 117, 69, 0.45);
+  border-radius: 4px;
+  padding: 0 5px;
+  overflow-wrap: anywhere;
+}
+
+/* ---------- Nav ---------- */
+
+.nav {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(12, 12, 13, 0.72);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid transparent;
+  transition: border-color 0.3s var(--ease);
+}
+.nav.is-scrolled { border-bottom-color: var(--rule-soft); }
+
+.nav__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  height: 64px;
+}
+
+.nav__mark {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  letter-spacing: 0.08em;
+  color: var(--text);
+}
+.nav__mark svg { width: 22px; height: 22px; }
+
+.nav__links {
+  display: flex;
+  gap: 4px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.nav__links a {
+  display: block;
+  padding: 8px 12px;
+  font-family: var(--font-mono);
+  font-size: 0.78rem;
+  letter-spacing: 0.06em;
+  color: var(--muted);
+  border-radius: 6px;
+  transition: color 0.2s, background-color 0.2s;
+}
+.nav__links a:hover,
+.nav__links a.is-active { color: var(--text); }
+.nav__links a.is-active { background: var(--surface); }
+.nav__links .nav__cta {
+  color: var(--bg);
+  background: var(--gold);
+  margin-left: 6px;
+}
+.nav__links .nav__cta:hover { color: var(--bg); background: var(--champagne); }
+
+/* ---------- Buttons ---------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 10px;
+  padding: 11px 18px;
+  border-radius: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  border: 1px solid var(--rule);
+  color: var(--text);
+  background: transparent;
+  transition: border-color 0.2s, background-color 0.2s, color 0.2s, transform 0.2s var(--ease);
+}
+.btn:hover { border-color: var(--gold); transform: translateY(-1px); }
+.btn--solid { background: var(--gold); color: var(--bg); border-color: var(--gold); }
+.btn--solid:hover { background: var(--champagne); border-color: var(--champagne); }
+.btn svg { width: 14px; height: 14px; }
+
+.link-arrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  letter-spacing: 0.05em;
+  color: var(--gold);
+}
+.link-arrow::after {
+  content: "→";
+  transition: transform 0.25s var(--ease);
+}
+.link-arrow:hover::after,
+a:hover .link-arrow::after { transform: translateX(4px); }
+
+/* ---------- Circuit: the SVG layer drawn by js/circuit.js ---------- */
+
+:root {
+  --rail-col: 84px;   /* space between the content edge and the text column (holds the spine) */
+  --rail-x: 11px;     /* main trace centre, measured from the content edge of .wrap */
+}
+
+main { position: relative; }
+
+.hero .wrap,
+.section .wrap { padding-left: calc(var(--gutter) + var(--rail-col)); }
+
+.circuit {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 0;
+  overflow: hidden;
+  pointer-events: none;
+}
+.circuit path { fill: none; stroke-linejoin: round; }
+
+/* hero escape traces: faded, masked radially around U1 */
+.ghost-traces path { stroke: var(--gold); stroke-opacity: 0.3; stroke-width: 1.5; }
+.ghost-traces .via { fill: var(--bg); stroke: var(--gold); stroke-opacity: 0.3; stroke-width: 1.5; }
+.chip-pin { fill: var(--gold); opacity: 0.4; }
+.chip-pin--live { opacity: 1; }
+
+/* bus: four quiet lines that jog around every stop */
+.bus,
+.pad-lead { stroke: var(--gold); stroke-opacity: 0.28; stroke-width: 2; }
+
+/* main trace: dim at rest (the signal lights it) */
+#c-main path { stroke: var(--gold); stroke-opacity: 0.32; stroke-width: 5; }
+
+.ring { fill: var(--bg); stroke: var(--gold); transition: fill 0.4s var(--ease); transform-box: fill-box; transform-origin: center; }
+.ring--major { stroke-width: 3; }
+.ring--minor { stroke-width: 2.5; }
+
+.pad { fill: var(--bg); stroke: var(--gold); stroke-opacity: 0.6; stroke-width: 2; transition: fill 0.4s var(--ease), stroke-opacity 0.4s var(--ease); }
+
+#c-gnd path { stroke: var(--gold); stroke-width: 3; stroke-linecap: round; }
+#c-gnd text {
+  font-family: var(--font-mono);
+  font-size: 11px;
+  letter-spacing: 0.14em;
+  fill: var(--faint);
+}
+
+/* scroll signal (built by circuit.js into #c-fx) */
+#sig-lit { stroke: var(--gold); stroke-width: 5; stroke-linecap: butt; }
+.ring.is-passed { fill: var(--gold); }
+.ring.is-flash { animation: ring-flash 0.6s var(--ease); }
+@keyframes ring-flash {
+  0%   { transform: scale(1);   filter: drop-shadow(0 0 0 rgba(227, 207, 154, 0)); }
+  35%  { transform: scale(1.3); filter: drop-shadow(0 0 7px rgba(227, 207, 154, 0.95)); }
+  100% { transform: scale(1);   filter: drop-shadow(0 0 0 rgba(227, 207, 154, 0)); }
+}
+.pad.is-lit { fill: var(--gold); stroke-opacity: 1; }
+
+/* reduced motion: no signal, everything drawn fully lit */
+.circuit.is-static #c-main path { stroke-opacity: 1; }
+.circuit.is-static .ring { fill: var(--gold); }
+.circuit.is-static .pad { fill: var(--gold); stroke-opacity: 1; }
+
+/* without JS: a plain line where the main trace would be */
+.no-js main::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  left: calc(max(0px, (100% - var(--wrap)) / 2) + var(--gutter) + var(--rail-x) - 2.5px);
+  width: 5px;
+  background: var(--gold);
+  opacity: 0.35;
+  pointer-events: none;
+}
+
+/* silkscreen part labels (U1, J1) */
+.silk {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.16em;
+  color: var(--faint);
+  margin: 0 0 10px;
+}
+
+/* ---------- Hero ---------- */
+
+.hero {
+  position: relative;
+  padding: clamp(48px, 9vh, 104px) 0 clamp(48px, 8vh, 96px);
+  min-height: calc(88vh - 64px);
+  display: flex;
+  align-items: center;
+}
+
+.eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0 0 22px;
+}
+
+.hero h1 {
+  font-size: clamp(3rem, 8vw, 6.4rem);
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+  font-weight: 600;
+  margin: 0 0 26px;
+}
+
+.hero__identity {
+  font-size: clamp(1.25rem, 2.2vw, 1.75rem);
+  line-height: 1.35;
+  color: var(--text);
+  margin: 0 0 16px;
+  max-width: 32ch;
+}
+.hero__identity em {
+  font-style: normal;
+  color: var(--champagne);
+}
+
+.hero__lede {
+  color: var(--muted);
+  margin: 0 0 30px;
+  max-width: 56ch;
+}
+
+.hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+/* U1: the hero copy sits inside a chip package; pins and traces come from js/circuit.js */
+.hero__chip {
+  position: relative;
+  border: 2px solid var(--gold);
+  border-radius: 10px;
+  background: var(--board);
+  padding: clamp(28px, 4.5vw, 56px);
+}
+.hero__chip::before {
+  /* pin-1 dot */
+  content: "";
+  position: absolute;
+  top: 12px;
+  left: 12px;
+  width: 8px;
+  height: 8px;
+  border-radius: 50%;
+  background: var(--gold);
+}
+
+/* ---------- Sections ---------- */
+
+.section {
+  position: relative;
+  padding: clamp(72px, 11vh, 128px) 0;
+}
+
+.section__head { margin-bottom: clamp(32px, 5vh, 56px); }
+.section__num {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin: 0;
+}
+.section h2 {
+  font-size: clamp(2rem, 3.6vw, 2.9rem);
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 600;
+  margin: 12px 0 0;
+}
+.section__intro {
+  max-width: 60ch;
+  color: var(--muted);
+  margin: 4px 0 0;
+}
+
+
+/* Project blocks: one column beside the spine; the figure sits beside the text on wide screens */
+.proj {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  column-gap: clamp(24px, 4vw, 56px);
+  row-gap: 0;
+  align-content: center;
+  align-items: start;
+  padding: clamp(32px, 5vh, 56px) 0;
+}
+/* wide screens: tag + h3 on row 1, text beside the figure on row 2, so the
+   figure's top lines up with the first paragraph */
+.proj--fig { grid-template-columns: minmax(0, 0.95fr) minmax(0, 1.05fr); }
+.proj--fig .proj__head { grid-column: 1; grid-row: 1; }
+.proj--fig .proj__body { grid-column: 1; grid-row: 2; }
+.proj--fig .proj__fig { grid-column: 2; grid-row: 2; }
+#work .proj { min-height: 80vh; }
+#projects .proj { min-height: 55vh; }
+
+.proj__tag,
+.feature__tag {
+  display: inline-flex;
+  align-items: center;
+  gap: 8px;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+  margin-bottom: 14px;
+}
+.proj__tag { margin-top: 0; }
+.proj__tag i {
+  width: 22px;
+  height: 0;
+  border-top: 3px solid var(--gold);
+}
+.proj__tag i.l-fin { border-top: 2px solid var(--champagne); }
+.proj__tag i.l-make { border-top: 2px dashed var(--copper); }
+
+.proj h3 {
+  font-size: clamp(1.5rem, 2.4vw, 2rem);
+  line-height: 1.15;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  margin: 0 0 14px;
+}
+.proj__text p { color: var(--muted); margin: 0 0 16px; }
+.proj__text { margin-bottom: 22px; max-width: min(62ch, 100%); }
+.proj__text p:last-child { margin-bottom: 0; }
+
+.chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  list-style: none;
+  margin: 0 0 22px;
+  padding: 0;
+}
+.chips li {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  letter-spacing: 0.04em;
+  color: var(--text);
+  padding: 4px 9px;
+  border: 1px solid var(--rule);
+  border-radius: 999px;
+}
+
+.proj__stats {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+.proj__stats li {
+  padding: 14px 16px;
+  background: var(--surface);
+  border: 1px solid var(--rule-soft);
+  border-radius: 10px;
+}
+.proj__stats b {
+  display: block;
+  font-size: 1.6rem;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  font-weight: 600;
+  color: var(--champagne);
+}
+.proj__stats span { font-size: 0.82rem; color: var(--muted); }
+.proj__stats b .todo { font-size: 0.55em; vertical-align: middle; }
+
+.proj__actions { display: flex; flex-wrap: wrap; gap: 10px; }
+
+/* figures size to their content: the CredX chart keeps its 720:380 aspect, images their own */
+.proj__fig {
+  margin: 0;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--rule-soft);
+  overflow: hidden;
+}
+.proj__fig > svg,
+.proj__fig > img { display: block; width: 100%; height: auto; }
+/* two chart variants: compact (larger text per viewBox unit) on phones */
+.proj__fig > .chart--sm { display: none; }
+@media (max-width: 760px) {
+  .proj__fig > .chart--lg { display: none; }
+  .proj__fig > .chart--sm { display: block; }
+}
+.proj__fig figcaption {
+  padding: 12px 16px;
+  border-top: 1px solid var(--rule-soft);
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.05em;
+  color: var(--faint);
+}
+
+/* Elsewhere: asymmetric */
+.elsewhere {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  gap: clamp(28px, 5vw, 72px);
+  align-items: start;
+}
+.photo {
+  position: relative;
+  aspect-ratio: 4 / 5;
+  border-radius: var(--radius);
+  background: var(--surface);
+  border: 1px solid var(--rule-soft);
+  overflow: hidden;
+}
+.photo img { width: 100%; height: 100%; object-fit: cover; }
+.photo::before,
+.photo::after {
+  /* corner registration marks */
+  content: "";
+  position: absolute;
+  width: 18px;
+  height: 18px;
+  border-color: var(--gold);
+  border-style: solid;
+  z-index: 2;
+}
+.photo::before { top: 12px; left: 12px; border-width: 2px 0 0 2px; }
+.photo::after { bottom: 12px; right: 12px; border-width: 0 2px 2px 0; }
+
+.facts { margin: 0; }
+.fact {
+  display: grid;
+  grid-template-columns: 150px 1fr;
+  gap: 20px;
+  padding: 20px 0;
+  border-top: 1px solid var(--rule-soft);
+}
+.fact:last-child { border-bottom: 1px solid var(--rule-soft); }
+.fact dt {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--gold);
+  padding-top: 4px;
+}
+.fact dd { margin: 0; }
+.fact dd strong { display: block; font-weight: 600; font-size: 1.08rem; }
+.fact dd span { color: var(--muted); font-size: 0.95rem; }
+
+/* Contact: J1, a pin header. Each bus line ends in a pad beside one row. */
+.contact { max-width: 720px; }
+.contact .contact__big {
+  font-size: clamp(2.4rem, 5vw, 4rem);
+  line-height: 1;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+  margin: 0 0 18px;
+}
+.contact .contact__big span { color: var(--gold); }
+.contact p { color: var(--muted); max-width: 42ch; margin: 0; }
+.contact__silk { margin: clamp(36px, 6vh, 56px) 0 10px; padding-left: 32px; }
+
+.pins {
+  list-style: none;
+  margin: 0;
+  padding: 0 0 0 32px;   /* room for the pads, which sit just left of each label */
+  max-width: 560px;
+  font-family: var(--font-mono);
+  font-size: 0.82rem;
+}
+.pin-row {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  min-height: 52px;
+  padding: 8px 10px 8px 0;
+  border-top: 1px solid var(--rule-soft);
+  transition: background-color 0.2s;
+}
+.pin-row:last-child { border-bottom: 1px solid var(--rule-soft); }
+.pin-row__lbl {
+  flex: none;
+  width: 110px;
+  color: var(--muted);
+  letter-spacing: 0.08em;
+}
+.pin-row a { color: var(--text); overflow-wrap: anywhere; transition: color 0.2s; }
+.pin-row:hover { background: var(--surface); }
+.pin-row:hover a { color: var(--champagne); }
+
+/* Footer */
+.footer {
+  padding: 36px 0 48px;
+  border-top: 1px solid var(--rule-soft);
+  color: var(--faint);
+}
+.footer__inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  flex-wrap: wrap;
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  letter-spacing: 0.08em;
+}
+
+/* Scroll reveal */
+.reveal { opacity: 0; transform: translateY(18px); transition: opacity 0.8s var(--ease), transform 0.8s var(--ease); }
+.reveal.is-in { opacity: 1; transform: none; }
+.no-js .reveal { opacity: 1; transform: none; }
+
+/* ==========================================================================
+   404 page (the case-page hero styles it still uses)
+   ========================================================================== */
+
+.case-hero {
+  position: relative;
+  padding: clamp(48px, 9vh, 104px) 0 clamp(36px, 6vh, 64px);
+  overflow: hidden;
+}
+.case-hero .wrap { position: relative; }
+.case-hero h1 {
+  font-size: clamp(2.4rem, 5.5vw, 4.2rem);
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+  font-weight: 600;
+  margin: 0 0 18px;
+  max-width: 18ch;
+}
+.case-hero__sum {
+  font-size: clamp(1.1rem, 1.6vw, 1.3rem);
+  line-height: 1.45;
+  color: var(--muted);
+  max-width: 56ch;
+  margin: 0;
+}
+.case-actions { display: flex; flex-wrap: wrap; gap: 10px; margin-top: 20px; }
+
+/* ==========================================================================
+   Responsive
+   ========================================================================== */
+
+@media (max-width: 1000px) {
+  .hero { min-height: 0; }
+  .hero__identity { max-width: 40ch; }
+  .proj--fig { grid-template-columns: minmax(0, 1fr); }
+  .proj--fig .proj__fig { grid-column: 1; grid-row: 3; margin-top: 24px; }
+  .elsewhere { grid-template-columns: minmax(0, 1fr); }
+  .photo { max-width: 360px; }
+}
+
+@media (max-width: 760px) {
+  body { font-size: 16px; }
+  .nav__links li:not(.keep) { display: none; }
+  /* the spine gets a narrower column: main trace + 2 bus lines and their jogs */
+  :root { --rail-col: 56px; }
+  .hero__chip { padding: 22px 20px; }
+  #work .proj,
+  #projects .proj { min-height: 0; }
+  .proj--fig .proj__fig { margin-top: 20px; }
+  .proj__stats { grid-template-columns: minmax(0, 1fr); }
+  .fact { grid-template-columns: 1fr; gap: 6px; }
+  .pin-row { flex-direction: column; align-items: flex-start; justify-content: center; gap: 2px; }
+  .pin-row__lbl { width: auto; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  *, *::before, *::after { transition-duration: 0.01ms !important; animation-duration: 0.01ms !important; animation-iteration-count: 1 !important; }
+  .reveal { opacity: 1; transform: none; }
+}
+
+/* ambient shimmer overlays (built by circuit.js into #c-shim) */
+#c-shim path { fill: none; stroke-linecap: butt; pointer-events: none; }
+.circuit.is-static #c-shim { display: none; }

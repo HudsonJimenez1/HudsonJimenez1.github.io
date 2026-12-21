@@ -1,0 +1,12 @@
+# Personal notes (never commit)
+CLAUDE.local.md
+CLAUDE.local.md.txt
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Design notes (local only)
+docs/
+.superpowers/
