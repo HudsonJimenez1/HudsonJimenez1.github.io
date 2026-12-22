@@ -511,7 +511,8 @@ main { position: relative; }
 }
 .photo {
   position: relative;
-  aspect-ratio: 4 / 5;
+  aspect-ratio: 1 / 1;
+  max-width: 340px;
   border-radius: var(--radius);
   background: var(--surface);
   border: 1px solid var(--rule-soft);
@@ -652,7 +653,7 @@ main { position: relative; }
   .proj--fig { grid-template-columns: minmax(0, 1fr); }
   .proj--fig .proj__fig { grid-column: 1; grid-row: 3; margin-top: 24px; }
   .elsewhere { grid-template-columns: minmax(0, 1fr); }
-  .photo { max-width: 360px; }
+  .photo { max-width: 340px; }
 }
 
 @media (max-width: 760px) {
